@@ -1,0 +1,8 @@
+node_modeules
+dist
+AGENTS.md
+CLAUDE.md
+.idea
+.vscode
+*.log
+.env
